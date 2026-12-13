@@ -14,7 +14,7 @@ import TextReveal from '../components/TextReveal'
 import MagneticButton from '../components/MagneticButton'
 
 const stats = [
-  { value: '3+', label: 'Projects Shipped' },
+  { value: '4+', label: 'Projects Shipped' },
   { value: '9', label: 'Certifications' },
   { value: '2', label: 'Languages' },
 ]

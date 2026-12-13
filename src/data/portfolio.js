@@ -84,6 +84,27 @@ const education = [
 const projects = [
   {
     id: 1,
+    name: 'U Matcha',
+    category: 'Japanese-Inspired Matcha Bar Concept',
+    role: 'Web Concept Developer',
+    status: 'completed',
+    description:
+      'An authentic Japanese-inspired matcha bar concept for Kigali. A calm, refined matcha concept site with a signature matcha aesthetic, menu placeholder, and opening details still to be confirmed.',
+    features: [
+      'Japanese-inspired matcha bar aesthetic',
+      'Slower matcha concept positioning for Kigali',
+      'Signature matcha visuals',
+      'Menu and opening details (to be confirmed)',
+      'Responsive design for all devices',
+    ],
+    challenges: 'Concept phase — menu items and opening hours are still to be confirmed.',
+    technologies: ['React', 'Vite', 'Tailwind CSS'],
+    liveUrl: 'https://u-matcha-demo.netlify.app/',
+    repoUrl: '',
+    screenshot: '',
+  },
+  {
+    id: 2,
     name: 'DOTTIE.YZ',
     category: 'Premium Streetwear E-commerce Platform',
     role: 'Full-Stack Developer',
@@ -104,7 +125,7 @@ const projects = [
     screenshot: '',
   },
   {
-    id: 2,
+    id: 3,
     name: 'Faith Over Fear',
     category: 'Streetwear E-commerce Platform',
     role: 'Full-Stack Developer',
@@ -125,7 +146,7 @@ const projects = [
     screenshot: '',
   },
   {
-    id: 3,
+    id: 4,
     name: 'Smart Expense Tracker',
     category: 'Personal Finance Application',
     role: 'Full-Stack Developer',
